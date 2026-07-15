@@ -10,7 +10,6 @@ An AI-powered personal stylist agent built with LangChain, LangGraph, RAG, and S
 - **Occasion-based styling** — pick from college fest, job interview, wedding, casual day, date night, birthday party
 - **AI outfit generation** — LangGraph agent picks the best top + bottom + shoes combination
 - **Lock any item** — want to wear a specific top or shoes? lock it and the agent builds around it
-- **Shopping links** — if a matching item is missing from your wardrobe, get direct links to buy from Myntra and Amazon
 - **Customize mode** — keep your top and swap the bottom with AI-ranked alternatives
 - **Smart caching** — photos analyzed once and cached locally, no repeated API calls
 
@@ -27,7 +26,7 @@ User picks occasion + vibe → LangChain RAG fetches rules from Pinecone
                                         ↓
                                Groq LLM generates outfit
                                         ↓
-                          Streamlit UI shows result + shopping links
+                          Streamlit UI shows result 
 ```
 
 ---
