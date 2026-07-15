@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+data/wardrobe_cache.json
+data/*.jpg
+data/*.png
+test_shirt.jpg

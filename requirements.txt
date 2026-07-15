@@ -1,0 +1,14 @@
+langchain
+langgraph
+langchain-groq
+langchain-google-genai
+langchain-pinecone
+langchain-community
+langchain-text-splitters
+pinecone-client
+google-generativeai
+python-dotenv
+streamlit
+pillow
+gradio-client
+requests
