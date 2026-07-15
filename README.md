@@ -125,6 +125,6 @@ streamlit run ui/app.py
 3. **Agent runs** → LangGraph orchestrates rag_node → locked_item_node → outfit_node
 4. **Groq generates** the best outfit combination with score and reason
 5. **Lock any item** → agent finds matching pieces from your wardrobe
-6. **Missing items** → Myntra and Amazon shopping links shown automatically
+
 
 
